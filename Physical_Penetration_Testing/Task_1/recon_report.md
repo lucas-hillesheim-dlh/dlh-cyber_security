@@ -1,7 +1,7 @@
 # Reconnaissance Summary Report
 **Target:** Meridian Technologies Inc. — 2800 Innovation Drive, Techville, ST 55100 (fictional)
 **Engagement:** Physical Penetration Test, Phase 1 (Reconnaissance)
-**Prepared by:** [Tester] | **Date:** 23 Oct 2026 | **Classification:** Client Confidential
+**Prepared by:** Tomás Reuter | **Date:** 23 Oct 2026 | **Classification:** Client Confidential
 
 ---
 ## 1. Executive Summary

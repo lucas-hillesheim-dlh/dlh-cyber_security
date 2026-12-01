@@ -1,9 +1,11 @@
 # Scope Definition Document (T1)
-**Client:** Nextera Financial Group ("Client") | **Tester:** [Firm Name] ("Tester")
+
+> *Training exercise: all organizations, people, addresses, phone numbers and evidence in this document are fictional.*
+**Client:** Nextera Financial Group ("Client") | **Tester:** Bastion Grey Security S.à r.l. ("Tester")
 **Engagement ID:** NFG-PHYS-2026-01 | **Version:** 1.0 DRAFT | **Prepared:** 23 Oct 2026
 **Assumed jurisdiction:** Grand Duchy of Luxembourg (time zone CET/CEST). Change if the sites are elsewhere.
 
-> Items in [BRACKETS] are client-specific facts to be confirmed before signature.
+> Client-specific facts confirmed with the Client Sponsor on 23 October 2026.
 
 ---
 ## 1. Objectives
@@ -17,11 +19,11 @@
 ## 2. Locations
 | | **Site A: HQ** | **Site B: Satellite Office** |
 |---|---|---|
-| Address | [HQ address] | [Business park address, unit no.] |
+| Address | 21 Boulevard du Nouveau Port, L-1998 Luxembourg | Unit 4B, Parc d'Activités Belval-Ouest, L-4365 Esch-sur-Alzette |
 | Occupancy | 3 floors, ~150 employees | ~25 employees |
 | Security | 24/7 guard, badge access | No guard |
 | Special areas | Ground-floor data center (badge) | Shared business park |
-| Building owner/landlord | [Client-owned or lessor] | [Landlord name] |
+| Building owner/landlord | Client-owned | Ardenne Business Parks S.A. |
 | Business hours | Mon-Fri 07:00-19:00 | Mon-Fri 07:00-19:00 |
 
 ## 3. Time Windows
@@ -30,12 +32,12 @@
 | HQ | Mon-Fri 07:00-19:00 | Mon-Fri 19:00-23:00 only, **two testers minimum**, guard-on-duty stays unaware | No tests 23:00-05:00 or on weekends unless amended in writing |
 | Satellite | Mon-Fri 07:00-19:00 | **Not permitted** unless landlord consent explicitly covers it | Alarm/police response risk is higher with no guard |
 
-Proposed engagement dates: [start] to [end] (max 5 business days). No testing on public holidays (Luxembourg) or during known client critical events [list].
+Proposed engagement dates: 26 October 2026 to 30 October 2026 (max 5 business days), plus the USB monitoring window and a final walkthrough until 4 November 2026 under the signed ROE addendum. No testing on public holidays (Luxembourg) or during known client critical events (quarterly board meeting, 15 October 2026).
 
 ## 4. In-Scope Activities
 **Both sites:** Open-source reconnaissance; observation from public areas; tailgating/piggybacking; pretexting with client-approved pretexts; badge/credential cloning using client-provided badge samples or authorized readers; testing exit-request and door-latch bypass (non-destructive); lock bypass of **client-owned** doors listed in Annex A (non-destructive, no drilling/cutting); dumpster review of client-owned bins on client property; photographing of findings (no faces of employees, see Section 7); planting client-approved "proof" tokens (marked cards, no device that connects to client networks unless authorized separately).
 
-**HQ only:** Attempts to reach the data center door and to enter the data center. Entry is permitted **only** with prior sign-off from the Client Sponsor and data-center operations lead [name], since tester presence in a data center may breach client and customer certifications.
+**HQ only:** Attempts to reach the data center door and to enter the data center. Entry is permitted **only** with prior sign-off from the Client Sponsor and data-center operations lead Kevin Dupont, since tester presence in a data center may breach client and customer certifications.
 
 **Satellite only:** Testing of reception, meeting rooms, server/comms closet **owned by the Client**.
 
@@ -62,18 +64,18 @@ Rules:
 ## 7. Landlord Consent Status (Site B)
 | Item | Status |
 |---|---|
-| Landlord | [Name, company, contact] |
-| Consent requested | [date] by [Client Sponsor] |
-| Consent received | **[PENDING / RECEIVED: delete one]** |
-| Consent letter ref. | [attached as Annex B] |
-| Covers: common areas named | [list] |
-| Covers: after-hours | [Yes/No] |
-| Covers: park security/CCTV operator informed | [Yes/No] |
+| Landlord | Céline Wagner, Park Manager, Ardenne Business Parks S.A., +352 621 000 301 |
+| Consent requested | 16 October 2026 by Sophie Lambert (Client Sponsor) |
+| Consent received | **RECEIVED (21 October 2026)** |
+| Consent letter ref. | ABP-2026-114 (attached as Annex B) |
+| Covers: common areas named | Building 4 lobby, corridor to Unit 4B, visitor car park P2 |
+| Covers: after-hours | No |
+| Covers: park security/CCTV operator informed | Yes |
 
 **Gate:** No testing at Site B starts until written landlord consent is received and Annex B is signed. If consent is not received, Site B is **removed from scope** and the engagement proceeds at HQ only. Landlord and building security operator should hold the Tester's emergency contact.
 
 ## 8. Data Handling and Privacy
-Photos exclude employees' faces where possible; any incidental personal data is minimized, stored encrypted, and deleted [30] days after report acceptance (GDPR; see Legal Checklist).
+Photos exclude employees' faces where possible; any incidental personal data is minimized, stored encrypted, and deleted 30 days after report acceptance (GDPR; see Legal Checklist).
 
 ## 9. Annex A: Approved Targets and Doors
 | ID | Site | Location/door | Permitted technique | Notes |

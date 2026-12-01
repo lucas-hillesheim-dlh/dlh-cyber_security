@@ -1,5 +1,5 @@
 # OSINT Summary — Meridian Technologies Inc. (Fictional)
-**Target:** 2800 Innovation Drive, Techville, ST 55100 | **Date:** 23 Oct 2026 | **Analyst:** [Tester]
+**Target:** 2800 Innovation Drive, Techville, ST 55100 | **Date:** 23 Oct 2026 | **Analyst:** Tomás Reuter
 
 ## Target Profile
 | Field | Detail |

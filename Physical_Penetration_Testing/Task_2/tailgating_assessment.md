@@ -21,7 +21,7 @@
 | Entry Point | Loading dock personnel door |
 | Method | Piggybacking (with apparent, if unverified, consent — e.g. dock staff waves the "delivery" through) |
 | Props | Delivery uniform, clipboard, a wrapped package addressed to a real (publicly known) employee name |
-| Cover Story | "Direct delivery, needs a signature from [name], fragile, can't leave at dock" |
+| Cover Story | "Direct delivery, needs a signature from Laura Bennett, fragile, can't leave at dock" |
 | Risk Level | Medium-High |
 | Success Estimate | 60% |
 | Countermeasures | Dock staff trained to call ahead for all "direct to employee" deliveries rather than waving them through; dock door never left open/unattended |

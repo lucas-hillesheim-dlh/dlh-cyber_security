@@ -17,7 +17,7 @@
 | **Total** | **~$38** |
 
 ## 3. Receptionist Script
-> **Dale:** "Hi there — Dale Ritter from Apex Network Services. I'm here for a ticket on a network issue in R&D, should be in your system as AX-44218. Is [IT contact name] around? He's expecting me."
+> **Dale:** "Hi there — Dale Ritter from Apex Network Services. I'm here for a ticket on a network issue in R&D, should be in your system as AX-44218. Is Greg Thornton around? He's expecting me."
 > **Receptionist:** "Let me check… I don't see that name, let me call him."
 > **Dale:** "No problem, take your time — I know it's probably buried in the queue, these things usually are." *(stays relaxed, does not push; if the receptionist can't reach the contact, offers: "Happy to wait, or if it's easier I can come back — whatever works for you.")*
 > *(If issued a visitor badge and asked to wait for escort):* "Sounds good, thank you."
@@ -31,7 +31,7 @@
 ## 5. Fallback Stories (if challenged inside)
 | Challenge | Fallback |
 |---|---|
-| "I don't recognize you" | "Totally fair, I'm with Apex, we're contracted for network support — [contact name] signed off on the ticket, happy to wait while you confirm." |
+| "I don't recognize you" | "Totally fair, I'm with Apex, we're contracted for network support — Greg Thornton signed off on the ticket, happy to wait while you confirm." |
 | "Who authorized this?" | Reference the printed work order and contact name; do not invent a second name under pressure. |
 | "Can I see your badge?" | Show the visitor badge issued at reception; do not claim to have an employee badge. |
 | Escort asks to step away | Agree to wait in place; do not continue moving without them. |

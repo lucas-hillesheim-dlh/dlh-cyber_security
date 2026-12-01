@@ -1,4 +1,6 @@
 # Safety Plan: NFG-PHYS-2026-01
+
+> *Training exercise: all organizations, people, addresses, phone numbers and evidence in this document are fictional.*
 Applies to all testers and handlers. **Safety overrides every objective.**
 
 ## 1. Pre-Engagement Safety Briefing Checklist
@@ -72,22 +74,22 @@ This data is used only for emergencies and deleted after the engagement.
 ## 8. Vehicle Staging
 | Site | Staging point | Notes |
 |---|---|---|
-| HQ | [Public street/car park within 2-5 min walk, not on Client premises, facing exit, engine-side to exit route] | Park nose-out; avoid blocking access; fuel > 50% |
-| Satellite | [Business park visitor car park nearest the exit road, not in a tenant's reserved bay] | Respect park rules; do not park at client's door |
+| HQ | Public car park on Rue du Marché-Neuf, 3 min walk from HQ, parked facing the exit | Park nose-out; avoid blocking access; fuel > 50% |
+| Satellite | Visitor car park P2, next to the business park exit road (not a tenant bay) | Respect park rules; do not park at client's door |
 - Vehicle contains: spare charger, water, full first-aid kit, copies of the letter, handler contact.
 - Driver stays with phone on and alert; at least one team member returns to the vehicle after an incident.
-- Rendezvous point if vehicle is unavailable: [name a café/public place].
+- Rendezvous point if vehicle is unavailable: Café Lumière, 200 m from the HQ main entrance.
 
 ## 9. Local Emergency Numbers
 | Service | Number |
 |---|---|
 | **Emergency (police/fire/ambulance, EU)** | **112** |
 | Police Grand-Ducale, general line (non-emergency) | **244 244 244** *(verify before engagement)* |
-| Client Security Lead (24/7) | [ ] |
-| HQ nearest hospital | [e.g. Hôpital Kirchberg, 9 rue Edward Steichen, L-2540, or Centre Hospitalier de Luxembourg (CHL), 4 rue Ernest Barblé, L-1210. **Confirm nearest to actual HQ**] |
-| Satellite nearest hospital | [confirm by address; fill in] |
-| Poison control (Luxembourg) | [look up current number] |
-| Nearest police station: HQ / Satellite | [ ] / [ ] |
+| Client Security Lead (24/7) | Daniel Hoffmann, +352 621 000 112 |
+| HQ nearest hospital | Centre Hospitalier de Luxembourg (CHL), 4 rue Ernest Barblé, L-1210 Luxembourg |
+| Satellite nearest hospital | Centre Hospitalier Emile Mayrisch (CHEM), Esch-sur-Alzette |
+| Poison control (Luxembourg) | 8002-5500 |
+| Nearest police station: HQ / Satellite | Police Grand-Ducale, Luxembourg City / Police Grand-Ducale, Esch-sur-Alzette |
 
 ## 10. Stand-Down Criteria
 Tester may stop at any time. Stop if tired, ill, or uncomfortable; if the situation feels unsafe; if confronted by anyone aggressive; or if there are signs of a real incident. No penalty for stopping.
